@@ -6,8 +6,15 @@ I take ML systems from exploratory notebook to validated production — and I di
 
 ## Now
 
-- **Enterprise document AI (internship)** — computer-vision digitization of large scanned archives: I work on the pipeline's neural extraction models (vision transformers, LoRA fine-tuning) and its evaluation methodology. Employer and project specifics stay private — the transferable methodology is public in [`leak-free-ml-evaluation`](https://github.com/pacocuevasg/leak-free-ml-evaluation).
+- **Data Scientist II, enterprise document AI** — computer-vision digitization of large scanned archives: I work on the pipeline's neural extraction models (vision transformers, LoRA fine-tuning) and its evaluation methodology. Employer and project specifics stay private — the transferable methodology is public in [`leak-free-ml-evaluation`](https://github.com/pacocuevasg/leak-free-ml-evaluation).
 - **Building DocOS** — a medical-office platform with an autonomous WhatsApp AI agent (Twilio, n8n, Gemini, Supabase) that pre-screens patients and generates structured clinical summaries. Relational schema aligned to FHIR R5 — design notes in [`fhir-mini-schema`](https://github.com/pacocuevasg/fhir-mini-schema).
+
+## Selected projects
+
+- [**ClaudeSniper**](https://github.com/pacocuevasg/ClaudeSniper) — native macOS menu bar app (Swift): capture anything on screen, read it with on-device OCR and get Claude's answer in a pop-up.
+- [**Side by Side**](https://github.com/pacocuevasg/side-by-side) — browser extension to watch YouTube, Netflix and Prime Video in sync, with a peer-to-peer WebRTC video call. [Website](https://pacocuevasg.github.io/side-by-side/)
+- [**vit-from-scratch**](https://github.com/pacocuevasg/vit-from-scratch) — a complete Vision Transformer in NumPy, with every hand-written gradient checked numerically.
+- [**leak-free-ml-evaluation**](https://github.com/pacocuevasg/leak-free-ml-evaluation) — how naive data splits inflate ML metrics, and a tested toolkit to prevent it.
 
 ## How I work
 
@@ -19,10 +26,10 @@ The agents write fast; the methodology is what makes their output trustworthy. T
 
 ## Stack
 
-**ML / CV:** Python, PyTorch, OpenCV, vision transformers (DINOv2), LoRA fine-tuning, pseudo-labeling
-**Agents & automation:** Claude, Devin, n8n, Zapier, Twilio WhatsApp Business API
-**Cloud & data:** AWS (GPU training), GCP (Vertex AI, Cloud Run), Supabase, SQL
-**Web:** TypeScript, REST APIs, Vercel (CI/CD)
+- **ML / CV:** Python, PyTorch, OpenCV, vision transformers (DINOv2), LoRA fine-tuning, pseudo-labeling
+- **Agents & automation:** Claude, Devin, n8n, Zapier, Twilio WhatsApp Business API
+- **Cloud & data:** AWS (GPU training), GCP (Vertex AI, Cloud Run), Supabase, SQL
+- **Web:** TypeScript, REST APIs, Vercel (CI/CD)
 
 ## Contact
 
